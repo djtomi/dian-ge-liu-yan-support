@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>点歌留言 - 技术支持</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #e0e0e0;
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+        header h1 {
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #f7971e, #ffd200);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+        header p {
+            color: #aaa;
+            font-size: 1.1em;
+        }
+        .logo-placeholder {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #f7971e, #ffd200);
+            border-radius: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: #1a1a2e;
+        }
+        section {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        section h2 {
+            font-size: 1.4em;
+            margin-bottom: 16px;
+            color: #ffd200;
+            border-bottom: 2px solid rgba(255,210,0,0.3);
+            padding-bottom: 10px;
+        }
+        section h3 {
+            margin: 20px 0 8px;
+            color: #f0f0f0;
+        }
+        p { margin-bottom: 12px; }
+        ul, ol { margin: 8px 0 16px 24px; }
+        li { margin-bottom: 6px; }
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .contact-item:last-child { border-bottom: none; }
+        .contact-label {
+            font-weight: 600;
+            min-width: 80px;
+            color: #ffd200;
+        }
+        a { color: #64b5f6; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .faq-item {
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q {
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+        .faq-a { color: #bbb; }
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(255,210,0,0.15);
+            color: #ffd200;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin: 2px;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 20px 16px; }
+            header h1 { font-size: 1.8em; }
+            section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <div class="logo-placeholder">🎵</div>
+        <h1>点歌留言</h1>
+        <p>店内点歌留言 · 便捷管理 · 温馨互动</p>
+    </header>
+
+    <!-- 应用简介 -->
+    <section>
+        <h2>📱 关于点歌留言</h2>
+        <p>
+            《点歌留言》是一款专为餐饮、娱乐场所设计的店内点歌与留言互动工具。
+            顾客可以通过 app 搜索歌曲、填写桌号、留下祝福语，提交至管理后台。
+            管理员可实时查看、处理留言，让每一首歌都成为连接顾客与店铺的情感纽带。
+        </p>
+        <div style="margin-top:12px">
+            <span class="badge">🎤 海量歌单</span>
+            <span class="badge">📝 祝福留言</span>
+            <span class="badge">⚡ 快速粘贴</span>
+            <span class="badge">🔐 管理员模式</span>
+            <span class="badge">📋 留言管理</span>
+        </div>
+    </section>
+
+    <!-- 使用说明 -->
+    <section>
+        <h2>📖 使用说明</h2>
+
+        <h3>🎵 点歌</h3>
+        <ol>
+            <li>打开 app 进入「点歌」页面</li>
+            <li>搜索歌名或歌手，选择想听的歌曲</li>
+            <li>填写桌号、你的称呼、推荐人及祝福语</li>
+            <li>点击提交，留言即进入管理列表</li>
+        </ol>
+
+        <h3>⚡ 快速粘贴</h3>
+        <ol>
+            <li>进入「快速粘贴」页面</li>
+            <li>粘贴格式化的点歌留言文本</li>
+            <li>系统自动识别并批量提交</li>
+        </ol>
+
+        <h3>🔐 管理员模式</h3>
+        <ol>
+            <li>进入「管理」页面，输入管理员邀请码（默认 888888）</li>
+            <li>查看所有留言，支持待处理 / 已处理 / 全部筛选</li>
+            <li>标记留言为已处理或恢复待处理</li>
+            <li>管理歌单：添加、编辑、删除歌曲</li>
+            <li>管理祝福语库：批量添加常用祝福</li>
+        </ol>
+    </section>
+
+    <!-- 常见问题 -->
+    <section>
+        <h2>❓ 常见问题</h2>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: 提交留言后如何处理？</div>
+            <div class="faq-a">管理员登录后可在「管理」页面查看所有留言，标记已处理。处理完成后，留言状态会在列表中更新。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q: 管理员邀请码忘了怎么办？</div>
+            <div class="faq-a">默认管理员邀请码为 <strong>888888</strong>。如果更改过密码且忘记，请卸载重装 app 后恢复默认密码（注意：此操作会清除已有数据）。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q: 如何添加新歌曲到歌单？</div>
+            <div class="faq-a">管理员进入「管理」→「歌单管理」，可手动添加歌曲（填写歌曲名、歌手名），也可批量导入。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q: 我的数据会丢失吗？</div>
+            <div class="faq-a">所有数据保存在设备本地，卸载 app 会清除数据。建议定期备份数据。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q: 支持哪些店铺使用？</div>
+            <div class="faq-a">适用于 KTV、酒吧、餐厅、咖啡厅、清吧、火锅店等任何有点歌互动需求的场所。</div>
+        </div>
+    </section>
+
+    <!-- 隐私政策 -->
+    <section>
+        <h2>🔒 隐私政策</h2>
+        <p><strong>最后更新日期：</strong>2026 年 7 月 15 日</p>
+
+        <h3>1. 信息收集</h3>
+        <p>本应用仅收集您主动填写的信息，包括：</p>
+        <ul>
+            <li>您提交点歌时填写的桌号、称呼、推荐人及祝福语内容</li>
+            <li>管理员设置的邀请码</li>
+        </ul>
+        <p>本应用<strong>不会</strong>收集您的个人身份信息（姓名、电话、地址等）、设备信息、位置信息或任何敏感信息。</p>
+
+        <h3>2. 信息存储</h3>
+        <p>所有数据仅存储在您的设备本地（Application Support 目录），本应用<strong>不会</strong>将数据上传至任何服务器或第三方平台。</p>
+
+        <h3>3. 信息使用</h3>
+        <p>收集的信息仅用于：</p>
+        <ul>
+            <li>在应用内展示和管理点歌留言</li>
+            <li>管理员处理顾客留言请求</li>
+        </ul>
+
+        <h3>4. 信息共享</h3>
+        <p>本应用<strong>不会</strong>向任何第三方共享、出售或传输您的数据。</p>
+
+        <h3>5. 数据删除</h3>
+        <p>卸载本应用即可完全删除所有本地存储的数据。管理员也可在应用内手动删除留言记录。</p>
+
+        <h3>6. 儿童隐私</h3>
+        <p>本应用不会故意收集 13 岁以下儿童的个人信息。</p>
+
+        <h3>7. 联系我们</h3>
+        <p>如您对本隐私政策有任何疑问，请通过下方联系方式与我们联系。</p>
+
+        <h3>8. 政策更新</h3>
+        <p>本隐私政策可能不定期更新。更新后会直接在应用内及本页面公布。</p>
+    </section>
+
+    <!-- 联系我们 -->
+    <section>
+        <h2>📞 联系我们</h2>
+
+        <div class="contact-item">
+            <span class="contact-label">📧 邮箱</span>
+            <span>djtomi@icloud.com</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-label">📱 抖音</span>
+            <span>@tomi6666</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-label">🕐 响应时间</span>
+            <span>工作日 24 小时内回复</span>
+        </div>
+    </section>
+
+    <!-- 版本信息 -->
+    <section>
+        <h2>📋 版本信息</h2>
+        <div class="contact-item">
+            <span class="contact-label">当前版本</span>
+            <span>1.0</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-label">兼容系统</span>
+            <span>iOS 17.0 及以上</span>
+        </div>
+        <div class="contact-item">
+            <span class="contact-label">语言支持</span>
+            <span>简体中文</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 点歌留言 App. All rights reserved.</p>
+        <p style="margin-top:8px; font-size:0.85em">
+            Support URL · Privacy Policy
+        </p>
+    </footer>
+
+</div>
+</body>
+</html>
